@@ -27,6 +27,11 @@ export default async (req) => {
 
   const jezik = d.jezik === "en" ? "en" : "hr";
 
+  // ako Netlify varijable nisu postavljene, klijent nudi rezervu (mail)
+  if (!process.env.TURNSTILE_SECRET || !(process.env.WA_BROJ || "").replace(/\D/g, "")) {
+    return json(503, { ok: false, greska: "postavke" });
+  }
+
   // Turnstile provjera
   const token = ocisti(d.token, 2048);
   if (!token) return json(400, { ok: false, greska: "provjera" });
