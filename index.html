@@ -1,38 +1,29 @@
 <!DOCTYPE html>
 <html lang="hr">
 <head>
-  <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-N65B9C4DH1"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-N65B9C4DH1');
-</script>
   <script>
   document.addEventListener('DOMContentLoaded', function() {
-    document.querySelectorAll('a[href*="wa.me"]').forEach(function(el) {
+    document.querySelectorAll('a[href="#narudzba"]').forEach(function(el) {
       el.addEventListener('click', function() {
-        gtag('event', 'whatsapp_click', {
-          'event_category': 'contact',
-          'event_label': 'whatsapp_button'
-        });
-      });
-    });
-
-document.querySelectorAll('a[href^="tel:"]').forEach(function(el) {
-      el.addEventListener('click', function() {
-        gtag('event', 'phone_click', {
-          'event_category': 'contact',
-          'event_label': 'phone_number'
-        });
+        gtag('event', 'order_click', { 'event_category': 'contact', 'event_label': 'order_button' });
       });
     });
   });
   </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {analytics_storage:'denied', ad_storage:'denied', ad_user_data:'denied', ad_personalization:'denied'});
+  try { if (localStorage.getItem('pl_consent') === 'granted') { gtag('consent', 'update', {analytics_storage:'granted'}); } } catch (e) {}
+  gtag('js', new Date());
+  gtag('config', 'G-N65B9C4DH1');
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-N65B9C4DH1"></script>
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#2B1B10">
 <title>Pčelarstvo Lasić — domaći hercegovački med, medovača i propolis</title>
 <meta name="description" content="Domaći hercegovački med, medovača i propolis iz Uzarića kraj Širokog Brijega — ručno vrcan i pakiran, direktno od pčelara Ilije Lasića.">
 <meta name="robots" content="index, follow">
@@ -43,6 +34,10 @@ document.querySelectorAll('a[href^="tel:"]').forEach(function(el) {
 <meta property="og:url" content="https://pcelarstvolasic.ba/">
 <meta property="og:locale" content="hr_HR">
 <meta property="og:image" content="https://pcelarstvolasic.ba/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:site_name" content="Pčelarstvo Lasić">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" hreflang="hr" href="https://pcelarstvolasic.ba/">
 <link rel="alternate" hreflang="en" href="https://pcelarstvolasic.ba/en/">
 <link rel="alternate" hreflang="x-default" href="https://pcelarstvolasic.ba/">
@@ -53,7 +48,7 @@ document.querySelectorAll('a[href^="tel:"]').forEach(function(el) {
   "name": "Pčelarstvo Lasić",
   "image": "https://pcelarstvolasic.ba/images/og-image.jpg",
   "url": "https://pcelarstvolasic.ba/",
-  "telephone": "+387-63-355-562",
+  "email": "ilijalasic@yahoo.com",
   "priceRange": "$$",
   "address": {
     "@type": "PostalAddress",
@@ -65,12 +60,70 @@ document.querySelectorAll('a[href^="tel:"]').forEach(function(el) {
   "description": "Domaći hercegovački med, medovača i propolis iz Uzarića kraj Širokog Brijega, ručno vrcan i pakiran direktno od pčelara Ilije Lasića.",
   "sameAs": [
     "https://instagram.com/pcelarstvo_lasic",
-    "https://web.facebook.com/pcelarstvolasic"
+    "https://web.facebook.com/pcelarstvolasic",
+    "https://www.youtube.com/@pcelarstvolasic9963"
   ]
 }
 </script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Work+Sans:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="/images/web/hero-800.webp" type="image/webp" media="(max-width:800px)">
+<link rel="preload" as="image" href="/images/web/hero-1400.webp" type="image/webp" media="(min-width:801px)">
+<link rel="stylesheet" href="/fonts/fonts.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Je li med pasteriziran ili miješan?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ne. Med se vrca i pakira ručno, u malim serijama, bez miješanja i pasterizacije."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Zašto mi je med postao gust ili kristalizirao?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Kristalizacija je prirodan proces i često znak da med nije industrijski obrađen. Brzina ovisi o vrsti meda: neki kristaliziraju za nekoliko tjedana, neki tek za mjesece. Ako ga želite ponovno tekućeg, tegli stavite u toplu vodenu kupelj do otprilike 40 °C. Ne grijte ga jače, jer se tako gube njegova svojstva."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kako čuvati med?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "U dobro zatvorenoj tegli, na tamnom i suhom mjestu pri sobnoj temperaturi. Hladnjak nije potreban. Med uzimajte čistom, suhom žlicom."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Što je medovača?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Domaća rakija na bazi meda, tradicionalne hercegovačke receture. Alkoholno je piće i namijenjeno isključivo punoljetnima."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Što je propolis i kako se koristi?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Propolis je prirodna pčelinja smola kojom pčele štite košnicu. Nije lijek. Prije uporabe posavjetujte se s liječnikom ili ljekarnikom, osobito ako ste alergični na pčelinje proizvode, trudni ili dojite."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kako naručiti i platiti?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ispunite obrazac za narudžbu na ovoj stranici. Nakon provjere otvorit će se WhatsApp s gotovom porukom, a cijenu, količinu i način preuzimanja ili dostave dogovaramo izravno."
+      }
+    }
+  ]
+}
+</script>
 <style>
   :root{
     --cream:#F3E7C6;
@@ -106,7 +159,7 @@ document.querySelectorAll('a[href^="tel:"]').forEach(function(el) {
   .hero{
     background:
       linear-gradient(180deg, rgba(43,27,16,0.82) 0%, rgba(43,27,16,0.94) 70%, var(--walnut) 100%),
-      url('images/hero-hives.jpg') center 30%/cover no-repeat;
+      url('/images/web/hero-800.webp') center 30%/cover no-repeat;
     color:var(--cream);
     position:relative;
     padding:100px 0 90px;
@@ -264,6 +317,62 @@ document.querySelectorAll('a[href^="tel:"]').forEach(function(el) {
   .lang-switch a.active{color:var(--amber); font-weight:600;}
   .lang-switch span{color:#6b5636; margin:0 1px;}
 
+
+  /* ORDER FORM */
+  .order{background:var(--walnut); color:var(--cream); padding:80px 0 20px;}
+  .order-inner{max-width:560px; margin:0 auto; text-align:center;}
+  .order .tag{color:var(--amber); font-family:'JetBrains Mono', monospace; font-size:12px; letter-spacing:0.14em; text-transform:uppercase; margin-bottom:14px; display:block;}
+  .order h2{font-size:30px; margin-bottom:14px;}
+  .order p.lead{color:#C9B180; margin-bottom:30px;}
+  #order-form{text-align:left; display:flex; flex-direction:column; gap:14px;}
+  .o-row{display:flex; align-items:center; justify-content:space-between; gap:16px; padding:12px 16px; border:1px solid rgba(217,142,4,0.3); border-radius:4px;}
+  .o-row span{font-size:15px;}
+  #order-form input[type=number]{width:70px; padding:8px; border-radius:3px; border:1px solid rgba(217,142,4,0.5); background:rgba(243,231,198,0.08); color:var(--cream); font:inherit; text-align:center;}
+  #order-form input[type=text], #order-form textarea{width:100%; padding:12px 14px; border-radius:3px; border:1px solid rgba(217,142,4,0.5); background:rgba(243,231,198,0.08); color:var(--cream); font:inherit;}
+  #order-form ::placeholder{color:#a8916a;}
+  #order-form textarea{min-height:76px; resize:vertical;}
+  .hp{position:absolute; left:-9999px; width:1px; height:1px; overflow:hidden;}
+  #order-form button{cursor:pointer; border:0; font-family:inherit; justify-content:center;}
+  #order-form button:disabled{opacity:.6; cursor:wait;}
+  #order-msg{min-height:22px; font-size:14px; color:var(--amber); text-align:center;}
+  #order-msg a{color:var(--cream);}
+  .cf-turnstile{align-self:center;}
+  .order + .contact{padding-top:50px;}
+
+
+  /* v2: pristupačnost, FAQ, ljepljivi gumb, pristanak */
+  .skip{position:absolute; left:-9999px; top:8px; background:var(--amber); color:var(--walnut); padding:10px 16px; z-index:200; border-radius:3px; font-weight:600; text-decoration:none;}
+  .skip:focus{left:8px;}
+  @media (min-width:801px){
+    .hero{background:linear-gradient(180deg, rgba(43,27,16,0.82) 0%, rgba(43,27,16,0.94) 70%, var(--walnut) 100%), url('/images/web/hero-1400.webp') center 30%/cover no-repeat;}
+  }
+  .faq{padding:10px 24px 90px; max-width:760px;}
+  .faq .tag{font-family:'JetBrains Mono', monospace; font-size:12px; letter-spacing:0.14em; text-transform:uppercase; color:var(--amber-deep); display:block; text-align:center; margin-bottom:14px;}
+  .faq h2{text-align:center; font-size:32px; margin-bottom:36px;}
+  .faq details{border-bottom:1px solid rgba(43,27,16,0.18);}
+  .faq details:first-of-type{border-top:1px solid rgba(43,27,16,0.18);}
+  .faq summary{cursor:pointer; list-style:none; padding:18px 32px 18px 0; position:relative; font-family:'Fraunces', serif; font-weight:600; font-size:18px;}
+  .faq summary::-webkit-details-marker{display:none;}
+  .faq summary::after{content:"+"; position:absolute; right:6px; top:50%; transform:translateY(-50%); color:var(--amber-deep); font-size:24px; line-height:1;}
+  .faq details[open] summary::after{content:"\2013";}
+  .faq details p{padding:0 0 20px; color:#4a3620; font-size:15.5px;}
+  .sticky-cta{display:none;}
+  @media (max-width:760px){
+    .sticky-cta{display:flex; position:fixed; left:16px; right:16px; bottom:16px; z-index:50; justify-content:center; box-shadow:0 8px 24px rgba(0,0,0,0.35); transition:opacity .2s ease, transform .2s ease;}
+    .sticky-cta.skriven{opacity:0; pointer-events:none; transform:translateY(20px);}
+    body{padding-bottom:84px;}
+  }
+  .consent{display:none; position:fixed; left:16px; right:16px; bottom:16px; max-width:560px; margin:0 auto; background:var(--walnut); color:var(--cream); border:1px solid rgba(217,142,4,0.5); border-radius:6px; padding:18px 20px; z-index:100; box-shadow:0 12px 40px rgba(0,0,0,0.4); font-size:14px;}
+  .consent.prikazi{display:block;}
+  .consent p{margin-bottom:14px; color:#E6D3A7;}
+  .consent a{color:var(--amber);}
+  .consent .row{display:flex; gap:10px; flex-wrap:wrap;}
+  .consent button{cursor:pointer; font:inherit; font-weight:600; padding:10px 18px; border-radius:3px; border:1.5px solid transparent;}
+  .consent .ok{background:var(--amber); color:var(--walnut);}
+  .consent .ne{background:transparent; border-color:rgba(243,231,198,0.4); color:var(--cream);}
+  .foot-links{margin-bottom:14px; display:flex; gap:18px; justify-content:center; flex-wrap:wrap;}
+  .foot-links a, .foot-links button{color:#C9B180; font-size:13px; background:none; border:0; cursor:pointer; font:inherit; font-size:13px; text-decoration:underline;}
+
   :focus-visible{outline:2px solid var(--amber); outline-offset:3px;}
   @media (prefers-reduced-motion: reduce){
     html{scroll-behavior:auto;}
@@ -272,6 +381,8 @@ document.querySelectorAll('a[href^="tel:"]').forEach(function(el) {
 </style>
 </head>
 <body>
+  <a class="skip" href="#sadrzaj">Preskoči na sadržaj</a>
+  <main id="sadrzaj">
 
   <section class="hero">
     <nav class="lang-switch"><a href="/" class="active">HR</a><span>/</span><a href="/en/">EN</a></nav>
@@ -280,10 +391,8 @@ document.querySelectorAll('a[href^="tel:"]').forEach(function(el) {
       <h1>Med ravno s paše hercegovačkog krša do vašeg stola</h1>
       <p class="lede">Domaći med, medovača i medni proizvodi — od pčelara koji svako saće poznaje po imenu.</p>
       <div class="cta-row">
-        <a class="btn btn-primary" href="https://wa.me/38763355562" target="_blank" rel="noopener">Naruči preko WhatsAppa</a>
+        <a class="btn btn-primary" href="#narudzba">Naruči preko WhatsAppa</a>
         <a class="btn btn-ghost" href="https://instagram.com/pcelarstvo_lasic" target="_blank" rel="noopener">Prati na Instagramu</a>
-        <a class="btn btn-ghost" href="https://web.facebook.com/pcelarstvolasic" target="_blank" rel="noopener">Facebook</a>
-        <a class="btn btn-ghost" href="https://www.youtube.com/@pcelarstvolasic9963" target="_blank" rel="noopener">YouTube</a>
       </div>
     </div>
   </section>
@@ -296,7 +405,7 @@ document.querySelectorAll('a[href^="tel:"]').forEach(function(el) {
       <p>Uz med se u istoj maloj proizvodnji dobiva i medovača, domaća rakija na bazi meda, te propolis — pčelinja smola poznata po ljekovitim svojstvima.</p>
       <p>Ilija se pčelarstvom bavi 15 godina i danas vodi oko 80 do 100 pčelinjih društava. Ujedno je i predsjednik Pčelarske udruge "Vrisak" iz Širokog Brijega.</p>
     </div>
-    <div class="hexframe"><img src="images/about-portrait.jpg" alt="Ilija Lasić, pčelar, kraj svojih košnica u Uzarićima"></div>
+    <div class="hexframe"><img src="/images/web/about-480.webp" srcset="/images/web/about-480.webp 480w, /images/web/about-800.webp 800w" sizes="(max-width:760px) 280px, 460px" width="480" height="640" alt="Ilija Lasić, pčelar, kraj svojih košnica u Uzarićima" decoding="async"></div>
   </section>
 
   <section class="products hexbg">
@@ -307,27 +416,27 @@ document.querySelectorAll('a[href^="tel:"]').forEach(function(el) {
         <div class="prod-card">
           <div class="glyph"><svg viewBox="0 0 24 24"><path d="M12 3c0 0-6 8-6 12a6 6 0 0 0 12 0c0-4-6-12-6-12z"/><path d="M9.5 15.5c0 1.4 1.1 2.5 2.5 2.5"/></svg></div>
           <h3>Hercegovački med</h3>
-          <p>Cvjetni med iz vlastitih pčelinjaka, ručno vrcan i pakiran. Vrsta ovisi o trenutnoj berbi (bagremov, livadski, planinski...) — za dostupnu vrstu pitajte na WhatsAppu.</p>
+          <p>Cvjetni med iz vlastitih pčelinjaka, ručno vrcan i pakiran. Vrsta ovisi o trenutnoj berbi (bagremov, livadski, planinski...) — dostupnu vrstu navedite u napomeni narudžbe.</p>
           <p class="pkg">Tegla 1 kg</p>
-          <span class="price">Cijena po dogovoru — upit preko WhatsAppa</span>
+          <span class="price">Cijena po dogovoru — naručite preko obrasca</span>
         </div>
         <div class="prod-card">
           <div class="glyph"><svg viewBox="0 0 24 24"><path d="M10 2h4"/><path d="M10 2v4.5L7.5 9.5V21a1 1 0 0 0 1 1h7a1 1 0 0 0 1-1V9.5L14 6.5V2"/><path d="M7.5 14h9"/></svg></div>
           <h3>Medovača</h3>
           <p>Domaća rakija na bazi meda, tradicionalna hercegovačka receptura.</p>
           <p class="pkg">Boca 0,5 l</p>
-          <span class="price">Cijena po dogovoru — upit preko WhatsAppa</span>
+          <span class="price">Cijena po dogovoru — naručite preko obrasca</span>
         </div>
         <div class="prod-card">
           <div class="glyph"><svg viewBox="0 0 24 24"><path d="M12 4c0 0-5 6.5-5 10.5a5 5 0 0 0 10 0C17 10.5 12 4 12 4z"/><path d="M12 12v5"/><path d="M9.5 14.5h5"/></svg></div>
           <h3>Propolis</h3>
           <p>Prirodna pčelinja smola iz vlastitih košnica, poznata po antiseptičkim svojstvima.</p>
           <p class="pkg">Bočica 10 ml</p>
-          <span class="price">Cijena po dogovoru — upit preko WhatsAppa</span>
+          <span class="price">Cijena po dogovoru — naručite preko obrasca</span>
         </div>
       </div>
       <figure class="prod-photo">
-        <img src="images/products-jars.jpg" alt="Tegle hercegovačkog meda, medovača i propolis Pčelarstva Lasić">
+        <img src="/images/web/jars-480.webp" srcset="/images/web/jars-480.webp 480w, /images/web/jars-960.webp 960w" sizes="(max-width:520px) 100vw, 480px" width="480" height="360" alt="Tegle hercegovačkog meda, medovača i propolis Pčelarstva Lasić" loading="lazy" decoding="async">
         <figcaption>Hercegovački med, medovača i propolis — spremni za isporuku</figcaption>
       </figure>
     </div>
@@ -338,15 +447,15 @@ document.querySelectorAll('a[href^="tel:"]').forEach(function(el) {
     <h2>Kako izgleda naš rad</h2>
     <p class="sub">Fotografije s terena — od paše u hercegovačkim brdima do vrcanja svježeg meda.</p>
     <div class="gallery-grid">
-      <figure><img src="images/gallery-new-1.jpg" alt="Pčelar među košnicama dok pčele lete iznad pčelinjaka" loading="lazy"></figure>
-      <figure><img src="images/gallery-new-2.jpg" alt="Red pčelinjih košnica pod oblačnim hercegovačkim nebom" loading="lazy"></figure>
-      <figure><img src="images/gallery-new-3.jpg" alt="Pčelar hvata roj pčela s grane stabla" loading="lazy"></figure>
-      <figure><img src="images/gallery-new-4.jpg" alt="Pčelar otvara košnicu na paši u planini uz dimilicu" loading="lazy"></figure>
-      <figure><img src="images/gallery-new-5.jpg" alt="Ram sa svježim saćem punim meda u rukama pčelara" loading="lazy"></figure>
-      <figure><img src="images/gallery-new-6.jpg" alt="Ram sa saćem i pčelama u letu, u pozadini pčelinjak i brda" loading="lazy"></figure>
-      <figure><img src="images/gallery-new-7.jpg" alt="Pogled odozgo na otvorenu košnicu sa svježim saćem" loading="lazy"></figure>
-      <figure><img src="images/gallery-new-8.jpg" alt="Pčelar hoda kroz livadu prema pčelinjaku" loading="lazy"></figure>
-      <figure><img src="images/gallery-new-9.jpg" alt="Ram pun pčela u rukama pčelara u zaštitnom odijelu" loading="lazy"></figure>
+      <figure><img src="/images/web/gal-1-400.webp" srcset="/images/web/gal-1-400.webp 400w, /images/web/gal-1-800.webp 800w" sizes="(max-width:760px) 50vw, 340px" width="400" height="533" alt="Pčelar među košnicama dok pčele lete iznad pčelinjaka" loading="lazy" decoding="async"></figure>
+      <figure><img src="/images/web/gal-2-400.webp" srcset="/images/web/gal-2-400.webp 400w, /images/web/gal-2-800.webp 800w" sizes="(max-width:760px) 50vw, 340px" width="400" height="533" alt="Red pčelinjih košnica pod oblačnim hercegovačkim nebom" loading="lazy" decoding="async"></figure>
+      <figure><img src="/images/web/gal-3-400.webp" srcset="/images/web/gal-3-400.webp 400w, /images/web/gal-3-800.webp 800w" sizes="(max-width:760px) 50vw, 340px" width="400" height="690" alt="Pčelar hvata roj pčela s grane stabla" loading="lazy" decoding="async"></figure>
+      <figure><img src="/images/web/gal-4-400.webp" srcset="/images/web/gal-4-400.webp 400w, /images/web/gal-4-800.webp 800w" sizes="(max-width:760px) 50vw, 340px" width="400" height="533" alt="Pčelar otvara košnicu na paši u planini uz dimilicu" loading="lazy" decoding="async"></figure>
+      <figure><img src="/images/web/gal-5-400.webp" srcset="/images/web/gal-5-400.webp 400w, /images/web/gal-5-768.webp 768w" sizes="(max-width:760px) 50vw, 340px" width="400" height="500" alt="Ram sa svježim saćem punim meda u rukama pčelara" loading="lazy" decoding="async"></figure>
+      <figure><img src="/images/web/gal-6-400.webp" srcset="/images/web/gal-6-400.webp 400w, /images/web/gal-6-800.webp 800w" sizes="(max-width:760px) 50vw, 340px" width="400" height="533" alt="Ram sa saćem i pčelama u letu, u pozadini pčelinjak i brda" loading="lazy" decoding="async"></figure>
+      <figure><img src="/images/web/gal-7-400.webp" srcset="/images/web/gal-7-400.webp 400w, /images/web/gal-7-800.webp 800w" sizes="(max-width:760px) 50vw, 340px" width="400" height="533" alt="Pogled odozgo na otvorenu košnicu sa svježim saćem" loading="lazy" decoding="async"></figure>
+      <figure><img src="/images/web/gal-8-400.webp" srcset="/images/web/gal-8-400.webp 400w, /images/web/gal-8-800.webp 800w" sizes="(max-width:760px) 50vw, 340px" width="400" height="533" alt="Pčelar hoda kroz livadu prema pčelinjaku" loading="lazy" decoding="async"></figure>
+      <figure><img src="/images/web/gal-9-400.webp" srcset="/images/web/gal-9-400.webp 400w, /images/web/gal-9-800.webp 800w" sizes="(max-width:760px) 50vw, 340px" width="400" height="533" alt="Ram pun pčela u rukama pčelara u zaštitnom odijelu" loading="lazy" decoding="async"></figure>
     </div>
   </section>
 
@@ -357,7 +466,7 @@ document.querySelectorAll('a[href^="tel:"]').forEach(function(el) {
       <div class="step">
         <span class="num">01</span>
         <h3>Pošaljite poruku</h3>
-        <p>Javite se na WhatsApp, telefon ili Instagram s količinom i proizvodom koji vas zanima.</p>
+        <p>Ispunite obrazac ispod s proizvodom i količinom koja vas zanima, ili nam pišite na Instagram.</p>
       </div>
       <div class="step">
         <span class="num">02</span>
@@ -372,22 +481,59 @@ document.querySelectorAll('a[href^="tel:"]').forEach(function(el) {
     </div>
   </section>
 
+  <section class="faq wrap" id="faq">
+    <span class="tag">Pitanja</span>
+    <h2>Često postavljana pitanja</h2>
+      <details><summary>Je li med pasteriziran ili miješan?</summary><p>Ne. Med se vrca i pakira ručno, u malim serijama, bez miješanja i pasterizacije.</p></details>
+      <details><summary>Zašto mi je med postao gust ili kristalizirao?</summary><p>Kristalizacija je prirodan proces i često znak da med nije industrijski obrađen. Brzina ovisi o vrsti meda: neki kristaliziraju za nekoliko tjedana, neki tek za mjesece. Ako ga želite ponovno tekućeg, tegli stavite u toplu vodenu kupelj do otprilike 40 °C. Ne grijte ga jače, jer se tako gube njegova svojstva.</p></details>
+      <details><summary>Kako čuvati med?</summary><p>U dobro zatvorenoj tegli, na tamnom i suhom mjestu pri sobnoj temperaturi. Hladnjak nije potreban. Med uzimajte čistom, suhom žlicom.</p></details>
+      <details><summary>Što je medovača?</summary><p>Domaća rakija na bazi meda, tradicionalne hercegovačke receture. Alkoholno je piće i namijenjeno isključivo punoljetnima.</p></details>
+      <details><summary>Što je propolis i kako se koristi?</summary><p>Propolis je prirodna pčelinja smola kojom pčele štite košnicu. Nije lijek. Prije uporabe posavjetujte se s liječnikom ili ljekarnikom, osobito ako ste alergični na pčelinje proizvode, trudni ili dojite.</p></details>
+      <details><summary>Kako naručiti i platiti?</summary><p>Ispunite obrazac za narudžbu na ovoj stranici. Nakon provjere otvorit će se WhatsApp s gotovom porukom, a cijenu, količinu i način preuzimanja ili dostave dogovaramo izravno.</p></details>
+  </section>
+
+  <section class="order" id="narudzba">
+    <div class="wrap order-inner">
+      <span class="tag">Narudžba</span>
+      <h2>Pošaljite narudžbu</h2>
+      <p class="lead">Odaberite proizvode i količine. Nakon provjere otvorit će se WhatsApp s gotovom porukom.</p>
+      <form id="order-form" novalidate>
+        <label class="o-row"><span>Hercegovački med (tegla 1 kg)</span><input type="number" name="kol_med" min="0" max="50" value="0" inputmode="numeric"></label>
+        <label class="o-row"><span>Medovača (boca 0,5 l)</span><input type="number" name="kol_medovaca" min="0" max="50" value="0" inputmode="numeric"></label>
+        <label class="o-row"><span>Propolis (bočica 10 ml)</span><input type="number" name="kol_propolis" min="0" max="50" value="0" inputmode="numeric"></label>
+        <input type="text" name="ime" placeholder="Ime i prezime" aria-label="Ime i prezime" maxlength="60" required autocomplete="name">
+        <input type="text" name="mjesto" placeholder="Mjesto isporuke / preuzimanja" aria-label="Mjesto isporuke / preuzimanja" maxlength="60" required autocomplete="address-level2">
+        <textarea name="napomena" placeholder="Napomena (npr. vrsta meda, način dostave)" aria-label="Napomena (npr. vrsta meda, način dostave)" maxlength="300"></textarea>
+        <div class="hp" aria-hidden="true"><label>Web <input type="text" name="web" tabindex="-1" autocomplete="off"></label></div>
+        <div class="cf-turnstile" data-sitekey="1x00000000000000000000AA"></div>
+        <button class="btn btn-primary" type="submit">Pošalji narudžbu</button>
+        <p id="order-msg" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  </main>
+
   <section class="contact hexbg" id="kontakt">
     <div class="wrap contact-inner">
       <span class="tag">Kontakt</span>
       <h2>Naručite direktno</h2>
-      <p class="sub">Odgovaramo najbrže na WhatsApp i Instagram poruke.</p>
+      <p class="sub">Narudžba preko obrasca stiže nam odmah, a odgovaramo i na Instagram poruke.</p>
       <ul class="contact-list">
-        <li><a href="tel:+38763355562">+387 63 355 562</a></li>
         <li><a href="mailto:ilijalasic@yahoo.com">ilijalasic@yahoo.com</a></li>
         <li><a href="https://instagram.com/pcelarstvo_lasic" target="_blank" rel="noopener">@pcelarstvo_lasic</a></li>
         <li><a href="https://web.facebook.com/pcelarstvolasic" target="_blank" rel="noopener">Facebook</a></li>
         <li><a href="https://www.youtube.com/@pcelarstvolasic9963" target="_blank" rel="noopener">YouTube</a></li>
         <li>Uzarići, Široki Brijeg, BiH</li>
       </ul>
-      <footer>Pčelarstvo Lasić — domaći med i medni proizvodi</footer>
+      <footer><div class="foot-links"><a href="/privatnost/">Privatnost</a><button type="button" id="cookie-postavke">Kolačići</button></div>Pčelarstvo Lasić — domaći med i medni proizvodi · © 2026</footer>
     </div>
   </section>
 
+  <a class="btn btn-primary sticky-cta" href="#narudzba">Naruči med</a>
+  <div class="consent" id="consent" role="dialog" aria-label="Kolačići i privatnost"><p>Koristimo Google Analytics za anonimnu statistiku posjeta, ali samo uz vaš pristanak. Fontove i slike posluživamo sami. <a href="/privatnost/">Više o privatnosti</a>.</p><div class="row"><button class="ok" id="consent-da" type="button">Prihvaćam</button><button class="ne" id="consent-ne" type="button">Odbij</button></div></div>
+  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+  <script src="/narudzba.js" defer></script>
+  <script src="/consent.js" defer></script>
 </body>
 </html>
